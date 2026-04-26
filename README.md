@@ -57,7 +57,7 @@ It helps organizations manage ambassadors efficiently while helping students imp
 
 ## 🎥 Demo Video
 
-👉 [Add your Loom / YouTube video link here]
+👉 https://www.loom.com/share/56860e8b080c42ffaff578227836bd10
 
 ---
 
