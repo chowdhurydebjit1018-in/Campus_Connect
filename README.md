@@ -50,7 +50,7 @@ It helps organizations manage ambassadors efficiently while helping students imp
 
 ## 🌐 Live Demo
 
-👉 https://campus-connect-gvzrb6u5o-chowdhurydebjit1018-ins-projects.vercel.app/
+👉 https://campus-connect-seven-bice.vercel.app/
 
 ---
 
